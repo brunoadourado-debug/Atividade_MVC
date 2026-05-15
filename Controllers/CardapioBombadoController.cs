@@ -60,5 +60,26 @@ namespace MVCAtividade.Controllers
             _repository.deletar(id);
             return RedirectToAction("Index");
         }
+
+        [HttpGet]
+        public IActionResult Editar(int id)
+        {
+            var cardapio = _repository.findObj(id);
+
+            return View(cardapio);
+        }
+
+        [HttpPost]
+        public IActionResult Atualizar(CardapioBombado cardapio)
+        {
+            
+            Console.WriteLine($"ID recebido: {cardapio.id}"); // se imprimir 0, o hidden não está funcionando
+
+            _repository.atualizar(cardapio);
+            
+            return RedirectToAction("Index");
+        }
+
+
     }
 }

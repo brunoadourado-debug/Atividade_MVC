@@ -38,5 +38,22 @@ namespace MVCAtividade.Repositories
             _context.CardapioBombado.Remove(p);
             _context.SaveChanges();
         }
+
+        public CardapioBombado findObj(int id)
+        {
+            return _context.CardapioBombado.FirstOrDefault(x => x.id == id);
+        }
+
+
+        public void atualizar(CardapioBombado bombado)
+        {
+            var Procuraobj = _context.CardapioBombado.FirstOrDefault(x => x.id == bombado.id);
+
+            Procuraobj.Prato = bombado.Prato;
+            Procuraobj.CaloriasBombadas = bombado.CaloriasBombadas;
+            Procuraobj.ComentarioGuloso = bombado.ComentarioGuloso;        
+            
+            _context.SaveChanges();
+        }
     }
 }

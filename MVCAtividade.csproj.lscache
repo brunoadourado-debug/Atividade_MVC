@@ -441,6 +441,7 @@ obj/Debug/net10.0/MVCAtividade.GeneratedMSBuildEditorConfig.editorconfig
 [additionalFiles]
 Views/CardapioBombado/
  Cadastro.cshtml
+ Editar.cshtml
  index.cshtml
 Views/Shared/
  _Layout.cshtml
@@ -452,6 +453,7 @@ Views/
 [dynamicFiles]
 Views/CardapioBombado/
  Cadastro.cshtml
+ Editar.cshtml
  index.cshtml
 Views/Shared/
  _Layout.cshtml

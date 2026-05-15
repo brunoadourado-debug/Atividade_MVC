@@ -1,0 +1,30 @@
+@model MVCAtividade.Models.CardapioBombado
+
+
+<body>
+    <h1>Editar</h1>
+
+    <form asp-controller="CardapioBombado" asp-action="Atualizar" method="post">
+        <input type="hidden" asp-for="id" />
+
+        <div>
+            <th>Prato</th>
+            <input asp-for="Prato"/>
+        </div>
+      
+
+        <div>
+            <th>CaloriasBombadas</th>
+            <input asp-for="CaloriasBombadas"/>
+        </div>
+
+        <div>
+                <th>ComentarioGuloso</th>
+            <input asp-for="ComentarioGuloso"/>
+        </div>
+
+        <button type="submit">Salvar</button>
+    </form>
+
+    <a asp-controller="CardapioBombado" asp-action="Index">Voltar</a>
+</body>

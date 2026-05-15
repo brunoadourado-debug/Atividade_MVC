@@ -23,11 +23,16 @@
                 <td>@cb.Prato</td>
                 <td>@cb.CaloriasBombadas</td>
                 <td>@cb.ComentarioGuloso</td>
+                
                 <td>
                     <form asp-controller="CardapioBombado" asp-action="Deletar" method="post">
-                        @Html.AntiForgeryToken()
                         <input type="hidden" name="id" value="@cb.id" />
                         <button type="submit">gulosinho</button>
+                    </form>
+
+                    <form asp-controller="CardapioBombado" asp-action="Editar" method="get">
+                    <input type="hidden" name="id" value="@cb.id" />
+                    <button type="submit">Editar</button>
                     </form>
                 </td>
             </tr>
