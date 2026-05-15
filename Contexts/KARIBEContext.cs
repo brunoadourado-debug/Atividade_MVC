@@ -10,6 +10,6 @@ namespace MVCAtividade.Contexts
     public class KARIBEContext : DbContext
     {
         public KARIBEContext(DbContextOptions<KARIBEContext> options) : base(options){}
-            public DbSet<CardapioBombado> Cardapio{get; set;}
+            public DbSet<CardapioBombado> CardapioBombado{get; set;}
     }
 }

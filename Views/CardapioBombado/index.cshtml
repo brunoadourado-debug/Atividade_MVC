@@ -1,22 +1,38 @@
+@model List<MVCAtividade.Models.CardapioBombado>
+
 <body>
     <h1>Cardapio</h1>
-    <a href="">Novo CardapioGuloso</a>
+    <p>Total de Gulosinho : @ViewBag.TotalGulosos</p>
+
+    <a asp-controller="CardapioBombado" asp-action="Cadastro">Novo CardapioGuloso</a>
+    
     <table>
         <thead>
             <tr>
                 <th>Prato</th>
                 <th>CaloriasBombadas</th>
                 <th>ComentarioGuloso</th>
+                <th>Ações</th>
             </tr>
         </thead>
         <tbody>
+
+        @foreach(CardapioBombado cb in Model)
+        {
             <tr>
-                <td>Hambúrguer Quádruplo com Bacon e Cheddar</td>
-                <td>1850</td>
-                <td>Quatro carnes suculentas e uma cascata de queijo que desafia as leis da física e da cardiologia.</td>
-              
-                <td><button></button></td>
+                <td>@cb.Prato</td>
+                <td>@cb.CaloriasBombadas</td>
+                <td>@cb.ComentarioGuloso</td>
+                <td>
+                    <form asp-controller="CardapioBombado" asp-action="Deletar" method="post">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="id" value="@cb.id" />
+                        <button type="submit">gulosinho</button>
+                    </form>
+                </td>
             </tr>
+        }
+
         </tbody>
     </table>
 </body>

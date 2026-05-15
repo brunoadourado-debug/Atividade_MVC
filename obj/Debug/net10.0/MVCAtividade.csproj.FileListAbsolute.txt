@@ -129,7 +129,6 @@ C:\Users\54844900811\Desktop\MVCAtividade\obj\Debug\net10.0\rjsmcshtml.dswa.cach
 C:\Users\54844900811\Desktop\MVCAtividade\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 C:\Users\54844900811\Desktop\MVCAtividade\obj\Debug\net10.0\scopedcss\bundle\MVCAtividade.styles.css
 C:\Users\54844900811\Desktop\MVCAtividade\obj\Debug\net10.0\scopedcss\projectbundle\MVCAtividade.bundle.scp.css
-C:\Users\54844900811\Desktop\MVCAtividade\obj\Debug\net10.0\compressed\4yw3a0b5qi-{0}-b9sayid5wm-b9sayid5wm.gz
 C:\Users\54844900811\Desktop\MVCAtividade\obj\Debug\net10.0\compressed\uzq3ch29lv-{0}-61n19gt1b8-61n19gt1b8.gz
 C:\Users\54844900811\Desktop\MVCAtividade\obj\Debug\net10.0\compressed\ikdl76f223-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 C:\Users\54844900811\Desktop\MVCAtividade\obj\Debug\net10.0\compressed\rltilx0irg-{0}-r8d474g2ap-r8d474g2ap.gz
@@ -145,3 +144,5 @@ C:\Users\54844900811\Desktop\MVCAtividade\obj\Debug\net10.0\refint\MVCAtividade.
 C:\Users\54844900811\Desktop\MVCAtividade\obj\Debug\net10.0\MVCAtividade.pdb
 C:\Users\54844900811\Desktop\MVCAtividade\obj\Debug\net10.0\MVCAtividade.genruntimeconfig.cache
 C:\Users\54844900811\Desktop\MVCAtividade\obj\Debug\net10.0\ref\MVCAtividade.dll
+C:\Users\54844900811\Desktop\MVCAtividade\obj\Debug\net10.0\MVCAtividade.sourcelink.json
+C:\Users\54844900811\Desktop\MVCAtividade\obj\Debug\net10.0\compressed\4yw3a0b5qi-{0}-ej3l7vwcm1-ej3l7vwcm1.gz
